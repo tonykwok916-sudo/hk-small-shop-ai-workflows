@@ -9,7 +9,7 @@ import workflow
 class TestWorkflowTool(unittest.TestCase):
     def test_list_finds_all_workflows(self):
         names = [p.name for p in workflow.workflow_files()]
-        self.assertEqual(len(names), 5)
+        self.assertEqual(len(names), 6)
         self.assertTrue(names[0].startswith("01-"))
 
     def test_find_by_number(self):

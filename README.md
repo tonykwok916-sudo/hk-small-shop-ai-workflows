@@ -22,6 +22,7 @@
 | 03 | [報價單相片轉表格核對](workflows/03-quotation-to-table.md) | 影低報價單，AI 轉成表格，再逐格核對總數 |
 | 04 | [收舖總結同翌日交接](workflows/04-closing-handover.md) | 收舖前寫低今日跟進事項，交俾聽日嘅自己或同事 |
 | 05 | [好評邀請訊息](workflows/05-review-invitation.md) | 客人滿意之後，禮貌邀請留評價（唔提供任何誘因） |
+| 06 | [維修／保養接單分流表](workflows/06-repair-triage.md) | 客人拎產品返嚟維修，先分流再講時間同價錢 |
 
 ## 快速開始
 
